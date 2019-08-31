@@ -1,1 +1,1 @@
-# C# resources
+[.NET Resources]()
