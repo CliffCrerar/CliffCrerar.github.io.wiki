@@ -8,5 +8,4 @@
 
 ## Azure
 
-### [Create Serverless Applications](https://docs.microsoft.com/en-us/learn/paths/create-serverless-applications/)
-`6.15 hours`
+### [Create Serverless Applications](https://docs.microsoft.com/en-us/learn/paths/create-serverless-applications/) `6.15 hours`
