@@ -5,3 +5,4 @@
 #### [awesome-jekyll-plugins](https://github.com/planetjekyll/awesome-jekyll-plugins)
 #### [jekyll-lab-notebook](https://github.com/tlnagy/jekyll-lab-notebook)
 #### [Just Jekyll](https://github.com/topics/jekyll-plugin)
+#### [Jekyll Themes](http://jekyllthemes.org)
