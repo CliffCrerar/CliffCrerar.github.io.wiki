@@ -9,3 +9,7 @@
 ## Azure
 
 ### [Create Serverless Applications](https://docs.microsoft.com/en-us/learn/paths/create-serverless-applications/) `6.15 hours`
+
+### **Functions**
+
+### [Environment Variables](https://docs.microsoft.com/en-us/azure/azure-functions/functions-dotnet-class-library#environment-variables)
