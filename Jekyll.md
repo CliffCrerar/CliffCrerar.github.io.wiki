@@ -2,3 +2,6 @@
 #### [Cheat sheet](https://learn.cloudcannon.com/jekyll-cheat-sheet/)
 #### [CloudCannon CMS with Jekyll](https://cloudcannon.com/pricing/)
 #### [Jekyll Variable documentations](https://jekyllrb.com/docs/variables/)
+#### [awesome-jekyll-plugins](https://github.com/planetjekyll/awesome-jekyll-plugins)
+#### [jekyll-lab-notebook](https://github.com/tlnagy/jekyll-lab-notebook)
+#### [Just Jekyll](https://github.com/topics/jekyll-plugin)
