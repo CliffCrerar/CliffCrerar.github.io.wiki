@@ -6,3 +6,6 @@ https://mongodb.github.io/node-mongodb-native/3.3/reference/ecmascriptnext/crud/
 
 
 https://docs.mongodb.com/v4.0/tutorial/install-mongodb-on-os-x/
+
+
+https://www.npmjs.com/package/ts-node-dev
