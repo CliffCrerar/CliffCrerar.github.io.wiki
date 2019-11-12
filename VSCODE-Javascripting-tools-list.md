@@ -1,0 +1,129 @@
+# Here are some useful extension included in this packs :
+
+- Angular Snippet by Dan Wahlin - VS Code snippets for Angular and TypeScript/HTML.
+- Angular Snippet by Mikael Morlund - 240 Angular Snippets (TypeScript, Html, Angular Material, Flex Layout, ngRx, RxJS, PWA & Testing).
+- Angular Snippet by John Papa - Angular snippets by John Papa.
+- Angular Schematics - Angular schematics (CLI commands) from files Explorer or Command Palette.
+- Angular Console - Angular Console for Visual Studio Code. The user interface app for the Angular CLI.
+
+- Auto Close Tag - Automatically add HTML/XML close tag, same as Visual Studio IDE or Sublime Text. (Disabled due high CPU issue).
+- Auto Rename Tag - Auto rename paired HTML/XML tag. (Disabled due high CPU issue).
+- Auto-Open Markdown Preview - Open Markdown preview automatically when opening a Markdown file.
+- AutoPrefixer - Parse CSS and add vendor prefixes automatically.
+- Babel JavaScript - VSCode syntax highlighting for today's JavaScript, ported from gandm's language-babel for Atom.
+- Beautify - Beautify code in place for VS Code.
+- Better Comments - Improve your code commenting by annotating with alert, informational, TODOs, and more!
+- Bookmarks - Mark lines and jump to them.
+- Bracket Pair Colorizer - A customizable extension for colorizing matching brackets. (Removed for version 2 release)
+- Bracket Pair Colorizer 2 - A customizable extension for colorizing matching brackets.
+- carbon-now-sh - A Code package to open the current editor content in carbon.now.sh .
+- cdnjs - Search and embed libraries from cdnjs.com in Visual Studio Code.
+- Change Case - Quickly change the case (camelCase, CONSTANT_CASE, snake_case, etc) of the current selection or current word.
+- Close HTML/XML tag - Quickly close last opened HTML/XML tag.
+- Color Info - Provides quick information about css colors.
+- CSS Formatter - Formatter for CSS.
+- CSS Peek - Allow peeking to css ID and class strings as definitions from html files to respective CSS. Allows peek and goto definition.
+- Debugger for Chrome - Debug your JavaScript code in the Chrome browser, or any other target that supports the Chrome Debugger protocol.
+- Debugger for Firefox - Debug your web application or browser extension in Firefox.
+- Dependency Analytics - Insights about your application dependencies: Security, License compatibility and AI based guidance to choose appropriate dependencies for your application. (Removed from Pack because some Issues, see Changelog 0.6.1 version).
+- Docker - Adds syntax highlighting, commands, hover tips, and linting for Dockerfile and docker-compose files.
+- DotENV - Support for dotenv file syntax.
+- EditorConfig for VS Code - EditorConfig Support for Visual Studio Code.
+- Error Lens - Improve highlighting of errors, warnings and other language diagnostics.
+- ES7 React/Redux/GraphQL/React-Native snippets - Simple extensions for React, Redux and GraphQL in JS/TS with ES7 syntax.
+- ESLint - Integrates ESLint JavaScript into VS Code.
+- ES6 Mocha Snippets - Shortcuts to reduce the amount of boiler plate you need to type when creating a test file using mocha.
+- File Utils - A convenient way of creating, duplicating, moving, renaming and deleting files and directories.
+- gi - Generating .gitignore files made easy.
+- gitignore - Language support for .gitignore files. Lets you pull .gitignore files from the https://github.com/github/gitignore repository.
+- Git History - View git log, file history, compare branches or commits.
+- GitLens Git supercharged - Supercharge the Git capabilities built into Visual Studio Code .Visualize code authorship at a glance via Git blame annotations and code lens, seamlessly navigate and explore Git repositories, gain valuable insights via powerful comparison commands, and so much more.
+- Git Graph - View a Git Graph of your repository, and perform Git actions from the graph.
+- GitHub Pull Requests - Pull Request Provider for GitHub.
+- Highlight Matching Tag - Highlights matching closing or opening tag.
+- HTML CSS Support - CSS support for HTML documents.
+- HTML Snippets - Full HTML tags including HTML5 Snippets.
+- Import Cost - Display import/require package size in the editor. (Disabled because this extension not work on some case and causes high CPU usage).
+- indent-rainbow - Makes indentation easier to read.
+- Inline HTML - IntelliSense, Emmet and Syntax Highlighting for html/css inside ES6 Template Strings.
+- IntelliSense for CSS class names in HTML - CSS class name completion for the HTML class attribute based on the definitions found in your workspace. (Disabled and changed to new version).
+- IntelliSense for CSS, SCSS class names in HTML, Slim and SCSS - :class and :id completion for HTML, Latte, Slim, ERB, Javascript, CSS and SCSS.
+- JavaScript (ES6) code snippets - Code snippets for JavaScript in ES6 syntax.
+- JavaScript Snippet Pack - A snippet pack to make you more productive working with JavaScript.
+- Jest - Use Facebook's Jest With Pleasure.
+- Jumpy - Jumpy provides fast cursor movement, inspired by Atom's package of the same name.
+- JS Refactor - Automated refactoring tools to smooth your development workflow.
+- Kubernetes - Develop, deploy and debug Kubernetes applications.
+- lit-html - Syntax highlighting and IntelliSense for html inside of JavaScript and TypeScript tagged template strings.
+- Live Server - Launch a development local Server with live reload feature for static & dynamic pages.
+- Live Share - Real-time collaborative development from the comfort of your favorite tools.
+- Live Share Audio - Adds audio calling capabilities to Visual Studio Live Share.
+- Markdown All in One - All you need to write Markdown (keyboard shortcuts, table of contents, auto preview and more).
+- Markdown Preview Enhanced - Markdown Preview Enhanced ported to vscode.
+- markdownlint - Markdown linting and style checking for Visual Studio Code.
+- MetaGo - vscode cursor move and select; jump, navigation, goto, acejump.
+- Multiple clipboards for VSCode - Override the regular Copy and Cut commands to keep selections in a clipboard ring.
+- Node.js Modules Intellisense - Autocompletes Node.js modules in import statements.
+- Node Readme - A VS Code extension to view javascript module documentation in editor.
+- npm - npm support for VS Code.
+- npm Intellisense - Visual Studio Code plugin that autocompletes npm modules in import statements.
+- open in browser - This allows you to open the current file in your default browser or application.
+- Paste JSON as Code - Copy JSON, paste as Go, TypeScript, C#, C++ and more.
+- Path Autocomplete - Provides path completion for visual studio code.
+- Path Intellisense - Visual Studio Code plugin that autocompletes filenames.
+- Polacode - Polaroid for your code.
+- Polymer IDE - Provides linting, autocompletion, and more for web components.
+- Polymer Syntax - Syntax Highlighting and theming for Polymer components.
+- Polymer v2/v3 Snippets - Build Polymer 2 and Polymer 3 web components faster with the power of snippets.
+- Prettier - Code formatter - VS Code plugin for prettier/prettier.
+- Quokka.js - Live Scratchpad for JavaScript.
+- React Native Tools - Debugging and integrated commands for React Native.
+- React-Native/React/Redux snippets for ES6/ES7 - Code snippets for React-Native/React/Redux es6/es7 and flowtype/typescript, Storybook.
+- React JS code snippets - Code snippets for Reactjs development in ES6 syntax.
+- Regex Previewer - Regex matches previewer for JavaScript, TypeScript, and Haxe in Visual Studio Code.
+- Remote Containers - Open any folder inside (or mounted into) a container and take advantage of Visual Studio Code's full feature set.
+- Remote SSH - Open any folder on a remote machine using SSH and take advantage of VS Code's full feature set.
+- REST Client - REST Client for Visual Studio Code.
+- Search node_modules - Quickly search the node_modules folder.
+- Settings Sync - Synchronize Settings, Snippets, Themes, File Icons, Launch, Keybindings, Workspaces and Extensions Across Multiple Machines Using GitHub Gist.
+- Surround - A simple yet powerful extension to add wrapper templates around your code blocks.
+- Svelte - Svelte language support for VS Code.
+- Svelte Intellisense - Provides intellisense for data, events, slots etc. in components.
+- Svelte 3 Snippets - Svelte 3 Snippets for VS Code.
+- SVG Viewer - SVG Viewer for Visual Studio Code.
+- Team Chat: for Slack, Discord, Live Share - Send and receive chat messages inside VSCode.
+- Trailing Spaces - Highlight trailing spaces and delete them in a flash.
+- TSLint - TSLint for Visual Studio Code.
+- TODO Highlight - Highlight TODOs, FIXMEs, and any keywords, annotations.
+- TODO List - List all action comments (TODO, FIXME, HACK etc) in an easy-to-read list.
+- Todo+ - Manage todo lists with ease. Powerful, easy to use and customizable.
+- Turbo Console Log - Automating the process of writing meaningful log messages.
+- Vetur - Vue tooling for VS Code.
+- Visual Studio IntelliCode - AI-assisted development.
+- VSCode-Faker - Generate fake data for name, address, lorem ipsum, commerce and much more.
+- Vue 2 Snippets - A Vue.js 2 Extension.
+- Vue VSCode Snippets - Snippets that will supercharge your Vue workflow.
+- Waka Time - Metrics, insights, and time tracking automatically generated from your programming activity.
+- YAML - YAML Language Support by Red Hat, with built-in Kubernetes and Kedge syntax support.
+
+# Theme and Icon Included In This Pack
+
+## Here are some recomended theme and icon included in this pack:
+
+- Ayu - A simple theme with bright colors and comes in three versions — dark, light and mirage for all day long comfortable work.
+- Cobalt2 Theme Official - Official theme by Wes Bos.
+- Hopscotch (Official) - Color scheme inspired by the Hopscotch learning platform for kids.
+- Horizon Theme - A beautifully warm dark theme for Visual Studio Code.
+- Material Theme - The most epic theme now for Visual Studio Code.
+- Material Icon Theme - Material Design Icons for Visual Studio Code.
+- Mirage - A Mirage blue theme with pastel tones.
+- Night Owl - A VS Code theme for the night owls out there. Now introducing Light Owl theme for daytime usage. - Decisions were based on meaningful contrast for reading comprehension and for optimal razzle dazzle.
+- Noctis - Noctis is a collection of light & dark themes with a well balanced blend of warm and cold colors.
+- Nomo Dark Icon Theme - Nomo Dark Icon Theme.
+- One Dark Pro - Atom's iconic One Dark theme for Visual Studio Code.
+- Palenight Theme - An elegant and juicy material-like theme for Visual Studio Code.
+- Shades of Purple - A professional theme suite with hand-picked & bold 🦄 shades of purple for your VS Code editor and terminal apps.
+- Slack Theme - Color scheme inspired by Slack's default themes.
+- Tomorrow and Tomorrow Night Theme Kit - Additional Tomorrow and Tomorrow Night themes for VS Code. Based on the - TextMate themes.
+- VSCode Great Icons - A big pack of icons (100+) for your files.
+- vscode-icons - Icons for Visual Studio Code.
