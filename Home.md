@@ -9,3 +9,6 @@ https://docs.mongodb.com/v4.0/tutorial/install-mongodb-on-os-x/
 
 
 https://www.npmjs.com/package/ts-node-dev
+
+
+https://medium.com/@tomsu/typescript-tips-tricks-c8fdef998d50
