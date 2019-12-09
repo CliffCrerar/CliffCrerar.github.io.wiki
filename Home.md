@@ -1,5 +1,7 @@
 Dev doc wiki
 
+https://docs.microsoft.com/en-gb/azure/azure-functions/
+
 https://chaseonsoftware.com/most-common-programming-case-types/#pascalcase
 
 https://mongodb.github.io/node-mongodb-native/3.3/reference/ecmascriptnext/crud/#updating-documents
