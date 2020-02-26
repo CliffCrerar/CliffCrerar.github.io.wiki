@@ -24,3 +24,21 @@
 ### MORE
 
 https://azure.microsoft.com/en-us/solutions/architecture
+
+https://www.freecodecamp.org/news/how-to-deploy-your-super-cool-node-app-to-azure-from-github-47ebff6c5448/
+
+https://medium.com/faun/deploying-a-node-js-app-to-azure-app-service-9f5c3b1ff580
+
+https://docs.microsoft.com/en-us/samples/azure-samples/active-directory-b2c-javascript-msal-singlepageapp/single-page-application-built-on-msaljs-with-azure-ad-b2c/
+
+https://docs.microsoft.com/en-us/samples/microsoftgraph/security-api-solutions/microsoft-graph-security-api/
+
+https://docs.microsoft.com/en-us/samples/azure-samples/active-directory-javascript-singlepageapp-angular/active-directory-javascript-singlepageapp-angular/
+
+https://docs.microsoft.com/en-us/samples/azure-samples/azure-cosmos-db-sql-api-nodejs-getting-started/azure-cosmos-db-sql-api-nodejs-getting-started/
+
+https://docs.microsoft.com/en-us/samples/browse/?languages=javascript,nodejs
+
+https://docs.microsoft.com/en-us/azure/javascript/
+
+https://docs.microsoft.com/en-us/azure/cloud-services/cloud-services-nodejs-develop-deploy-express-app
